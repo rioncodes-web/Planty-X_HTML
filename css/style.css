@@ -1,0 +1,431 @@
+/* ---------- font links start ------------ */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Belleza&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Adamina&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+
+
+
+/* ---------- font links end ------------ */
+/* ----------- common css part start --------- */
+*{
+    margin: 0;
+    padding: 0;
+}
+img{
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+}
+ul,ol{
+    list-style: none;
+}
+h2,h2,h3,h4,h5,h6,p,ul,ol{
+    margin: 0;
+    padding: 0;
+}
+/* ----------- common css part end --------- */
+/* ------------ variable part start ---------- */
+:root{
+    --font_quicksand:"Quicksand", sans-serif;
+    --primarycolor:#010101;
+    --font_belleza:"Belleza", sans-serif;
+    --font_adamina: "Adamina", serif;
+    --font_abel:"Abel", sans-serif;
+    --font_lora:"Lora", serif;
+
+
+
+}
+/* ------------ variable part end ---------- */
+/* ------------- navbar part start --------- */
+.mainMenu{
+    padding-top: 29px;
+    padding-bottom: 29px;
+}
+.logo{
+    width: 123px;
+    margin-right: 0;
+}
+.menuItems ul{
+    gap: 45px;
+}
+.menuItems ul li a{
+    padding: 0 !important;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--font_quicksand);
+    color: #000;
+
+}
+.navButtons ul{
+    display: flex;
+    gap: 33px;
+}
+.navButtons ul li a{
+    color: black;
+}
+
+/* ------------- navbar part end --------- */
+/* ----------- banner part start ---------- */
+#banner{
+    padding-top: 94px;
+    position: relative;
+}
+.bannerImg{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.bannerText h1{
+    font-size: 86px;
+    font-family: var(--font_belleza);
+    font-weight: 400;
+    color: var(--primarycolor);
+    width: 535px;
+    margin-bottom: 53px;
+
+}
+.bannerText a{
+    width: 178px;
+    height: 55px;
+    background: var(--primarycolor);
+    border-radius: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--font_adamina);
+    color: #fff;
+    margin-bottom: 59px;
+}
+.bannerText h2{
+    width: 320px;
+    font-size: 24px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: var(--primarycolor);
+    margin-bottom: 33px;
+}
+.bannerText p{
+    font-size: 16px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: var(--primarycolor);
+    margin-bottom: 62px;
+}
+.brandImg{
+    display: flex;
+    gap: 90px;
+}
+.brand1{
+    width: 190px;
+}
+.brand2{
+    width: 115px;
+}
+.plantText{
+    width: 453px;
+    font-family: var(--font_abel);
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--primarycolor);
+    margin-top: 220px;
+
+}
+.greenText h2{
+    width: 627px;
+    font-family: var(--font_lora);
+    font-size: 36px;
+    font-weight: 500;
+    color: #000;
+    margin-top: 220px;
+
+}
+.greenText a{
+    font-size: 20px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: var(--primarycolor);
+    margin-top: 66px;
+}
+.greenText span{
+    display: inline-block;
+    width: 33px;
+    height: 33px;
+    background: var(--primarycolor);
+    color: #fff;
+    border-radius: 50%;
+    padding-left: 7px;
+    padding-top: 2px;
+}
+
+/* ----------- banner part end ---------- */
+/*  --------- together part start ----------- */
+
+#together{
+    width: 100%;
+    height: 436px;
+    background: #EDEDED;
+    margin-top: 446px;
+    position: relative;
+
+}
+.togetherImg{
+    position: absolute;
+    top: -293px;
+}
+.togetherText h2{
+    margin-top: 346px;
+    font-size: 36px;
+    font-family: var(--font_lora);
+    font-weight: 500;
+    color: #000;
+    text-align: center;
+}
+/*  --------- together part end ----------- */
+/*  --------- shop part start -------- */
+#shop{
+    padding-top: 114px;
+}
+.shopText p{
+    font-size: 20px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: #000;
+    letter-spacing: 10px;
+    margin-bottom: 34px;
+}
+.shopText h2{
+    font-size: 48px;
+    font-family: var(--font_lora);
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 37px;
+    width: 526px;
+}
+.shopText a{
+    width: 134px;
+    height: 41px;
+    background: var(--primarycolor);
+    border-radius: 29px;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: var(--font_adamina);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 49px;
+}
+.shopImgText{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+.shopImgText p{
+    font-size: 20px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: #000;
+}
+/*  --------- shop part end -------- */
+/*  ---------- review part start ---------- */
+#review{
+    padding-top: 161px;
+}
+.reviewText h2{
+    font-size: 20px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 23px;
+}
+.reviewText p{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 10px;
+    width: 262px;
+}
+.rating{
+    display: flex;
+    gap: 17px;
+    margin-bottom: 15px;
+}
+.rating ul{
+    display: flex;
+    gap: 6px;
+    color: #DEEC3C;
+}
+.rating h2{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+   color: #000;
+
+}
+.reviewText h3{
+    font-size: 13px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    color: #000;
+}
+.customerReview h2{
+    font-size: 36px;
+    font-weight: 500;
+    font-family: var(--font_lora);
+    color: #000;
+    margin-bottom: 59px;
+}
+.customerReview h3{
+    font-size: 24px;
+    font-weight: 500;
+    font-family: var(--font_lora);
+    color: #000;
+    margin-bottom: 11px;
+}
+.customerReview p{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+    color: #000;
+}
+.reviewImg{
+    width: 500px;
+
+}
+.reviewImg2{
+    width: 780px;
+}
+/*  ---------- review part end ---------- */
+/* ------------- inspired part start -------- */
+#inspired{
+    margin-top: 52px;
+}
+.inspiredText{
+    padding-top: 72px;
+    padding-bottom: 461px;
+    padding-left: 116px;
+    background: url(../images/Frame\ 37.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.inspiredText h2{
+    font-size: 48px;
+    font-family: var(--font_lora);
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 9px;
+    width: 401px;
+}
+.inspiredText p{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 7px;
+    width: 286px;
+}
+.inspiredText a{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 33px;
+}
+.inspiredText a span{
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.subscribeRow{
+    margin-top: 50px;
+}
+.updateText h2{
+    font-size: 48px;
+    font-weight: 500;
+    font-family: var(--font_lora);
+    color: #000;
+    width: 706px;
+}
+.subscribe{
+    margin-left: 208px;
+    margin-top: 70px;
+    border-bottom: 2px solid #000;
+    display: flex;
+    justify-content: space-between;
+}
+.subscribe input{
+    width: 70%;
+    border: none;
+    outline: none;
+}
+.subscribe input::placeholder{
+    font-size: 16px;
+    font-family: var(--font_abel);
+    font-weight: 400;
+}
+.subscribe button{
+    width: 128px;
+    height: 40px;
+    border-radius: 26px;
+    font-size: 14px;
+    font-family: var(--font_adamina);
+    font-weight: 400;
+    background: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 7px;
+}
+/* ------------- inspired part end -------- */
+/*  ---------- footer part start ----------- */
+#endMenu{
+    background: #F3F3F3;
+    padding-top: 60px;
+    padding-bottom: 63px;
+    margin-top: 67px;
+}
+.endMenuRow{
+    display: flex;
+    justify-content: space-between;
+}
+.endMenuItems ul{
+    display: flex;
+    gap: 59px;
+}
+.endMenuItems ul li a{
+    font-size: 16px;
+    font-family: var(--font_quicksand);
+    font-weight: 400;
+    color: #000;
+}
+.endMenuIcons ul{
+    display: flex;
+    gap: 60px;
+
+}
+.endMenuIcons ul li a{
+    color: #000;
+}
+/*  ---------- footer part start ----------- */
